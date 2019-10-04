@@ -12,6 +12,8 @@ didn't work? try pip3:
 pip3 install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xbuild-jar.zip
 </pre>
 
+try not to use sudo
+
 # Use
 
 Usage:
