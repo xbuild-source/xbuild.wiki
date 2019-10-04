@@ -12,6 +12,10 @@ Usage:
 
 xbuild.jar [url] [branch] [number] [commit] [scripts...]
 
+1. url the url of the remote git repository, e.g., 
+
+Example:
+
 <pre>
 % xbuild.jar 
 xbuild master-190-860ebf3
