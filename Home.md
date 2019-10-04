@@ -8,6 +8,10 @@ pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xb
 
 # Use
 
+Usage:
+
+xbuild.jar [url] [branch] [number] [commit] [script..]
+
 <pre>
 % xbuild.jar 
 xbuild master-190-860ebf3
