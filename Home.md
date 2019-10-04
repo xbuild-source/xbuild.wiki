@@ -6,6 +6,12 @@ Welcome to the xbuild-jar wiki!
 pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xbuild-jar.zip
 </pre>
 
+didn't work? try pip3:
+
+<pre>
+pip3 install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xbuild-jar.zip
+</pre>
+
 # Use
 
 Usage:
