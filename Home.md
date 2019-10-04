@@ -9,10 +9,7 @@ pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xb
 # Use
 
 <pre>
-xbuild.jar 
-</pre>
-
-<pre>
+% xbuild.jar 
 xbuild master-190-860ebf3
 export XBUILD_BRANCH="master"
 export XBUILD="master-190-860ebf3"
