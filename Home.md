@@ -12,7 +12,7 @@ Usage:
 
 xbuild.jar [url] [branch] [number] [commit] [scripts...]
 
-1. url the url of the remote git repository, e.g., 
+1. url the url of the remote git repository, e.g., git@github.com:xbuild-jar/xbuild-jar.git
 
 Example:
 
