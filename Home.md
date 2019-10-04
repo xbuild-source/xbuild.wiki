@@ -10,7 +10,6 @@ Install xbuild-jar using pip:
 pip install https://github.com/xbuild-jar/xbuild-jar/releases/download/master-187-8b41e87/xbuild.jar.zip
 </pre>
 
-
 # Use
 
 # Contribute
