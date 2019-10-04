@@ -18,6 +18,13 @@ xbuild.jar [url] [branch] [number] [commit] [scripts...]
 1. commit the commit to run, e.g., ```860ebf3```
 1. scripts... the scripts to run, e.g., ```deploy-prod```
 
+Notes:
+
+1. if url is not provided then the local git repo is used
+1. if branch is not provided then the default branch is used (e.g., ```master```)
+1. if number is provided then the number is used.. else if commit is provided then the commit is used.. else the latest number and commit is used
+1. if scripts are provided then the scripts are run
+
 Example:
 
 <pre>
