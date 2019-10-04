@@ -10,7 +10,7 @@ pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xb
 
 Usage:
 
-xbuild.jar [url] [branch] [number] [commit] [script..]
+xbuild.jar [url] [branch] [number] [commit] [scripts...]
 
 <pre>
 % xbuild.jar 
