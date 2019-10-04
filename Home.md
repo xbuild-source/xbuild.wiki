@@ -10,7 +10,9 @@ pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xb
 
 Usage:
 
+<pre>
 xbuild.jar [url] [branch] [number] [commit] [scripts...]
+</pre>
 
 1. url the url of the remote git repository, e.g., ```git@github.com:xbuild-jar/xbuild-jar.git```
 1. branch the branch to run xbuild.jar, e.g., ```master```
