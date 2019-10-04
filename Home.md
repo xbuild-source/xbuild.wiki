@@ -7,7 +7,8 @@ The latest version can always be found here: https://github.com/xbuild-jar/xbuil
 Install xbuild-jar using pip:
 
 <pre>
-<.pre>
+pip install https://github.com/xbuild-jar/xbuild-jar/releases/download/master-187-8b41e87/xbuild.jar.zip
+</pre>
 
 
 # Use
