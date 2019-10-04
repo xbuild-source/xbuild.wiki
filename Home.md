@@ -8,4 +8,18 @@ pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xb
 
 # Use
 
+<pre>
+xbuild.jar 
+</pre>
+
+<pre>
+xbuild master-190-860ebf3
+export XBUILD_BRANCH="master"
+export XBUILD="master-190-860ebf3"
+export XBUILD_NUMBER="190"
+export XBUILD_COMMIT="860ebf3304cba0ea57eaee0faf622650353ac994"
+export XBUILD_COMMITTIME="2019-10-04T12:58:05Z"
+export XBUILD_DATETIME="2019-10-04T12:58:05Z"
+</pre>
+
 # Contribute
