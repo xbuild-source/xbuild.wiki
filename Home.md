@@ -1,17 +1,17 @@
-Welcome to the xbuild-jar wiki!
+Welcome to the xbuild wiki!
 
 # Install
 
 install using pip:
 
 <pre>
-pip install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xbuild-jar.zip
+pip install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
 </pre>
 
 didn't work? try pip3:
 
 <pre>
-pip3 install https://github.com/xbuild-jar/xbuild-jar/releases/latest/download/xbuild-jar.zip
+pip3 install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
 </pre>
 
 try not to use sudo
