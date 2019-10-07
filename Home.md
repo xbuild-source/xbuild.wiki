@@ -2,7 +2,7 @@ Welcome to the xbuild wiki!
 
 # Install
 
-install using pip:
+use pip:
 
 <pre>
 pip install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
