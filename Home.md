@@ -1,8 +1,8 @@
 Welcome to the xbuild wiki!
 
-xbuild is a tool that makes it easy to get a human-friendly monotonically increasing git repo build number
+Xbuild is a tool that makes it easy to get a human-friendly monotonically increasing git repo build number.
 
-the xbuild number is effectively ```git rev-list <branch> --count --first-parent```
+The xbuild number is effectively ```git rev-list <branch> --count --first-parent```.
 
 # Install
 
