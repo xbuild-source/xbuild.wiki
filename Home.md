@@ -1,22 +1,12 @@
 Welcome to the xbuild wiki!
 
+xbuild is a tool that makes it easy to get a human-friendly monotonically increasing git repo build number
+
+the xbuild number is effectively ```git rev-list <branch> --count --first-parent```
+
 # Install
 
-use pip:
-
-<pre>
-pip install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
-</pre>
-
-didn't work? try pip3:
-
-<pre>
-pip3 install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
-</pre>
-
-try not to use sudo
-
-mac: missing pip? sudo easy_install pip
+see README.md
 
 # Use
 
