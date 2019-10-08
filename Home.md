@@ -43,4 +43,6 @@ export XBUILD_COMMITTIME="2019-10-04T12:58:05Z"
 export XBUILD_DATETIME="2019-10-04T12:58:05Z"
 </pre>
 
+> Note- XBUILD_DATETIME is legacy/deprecated.. use XBUILD_COMMITTIME
+
 # Contribute
