@@ -26,7 +26,7 @@ Usage:
 xbuild.jar [url] [branch] [number] [commit] [scripts...]
 </pre>
 
-1. url the url of the remote git repository, e.g., ```git@github.com:xbuild-jar/xbuild-jar.git```
+1. url the url of the remote git repository, e.g., ```git@github.com:xbuild-source/xbuild.git```
 1. branch the branch to run xbuild.jar, e.g., ```master```
 1. number the xbuild number to run, e.g., ```234```
 1. commit the commit to run, e.g., ```860ebf3```
