@@ -35,7 +35,6 @@ Example:
 
 <pre>
 % xbuild.jar 
-xbuild master-190-860ebf3
 export XBUILD_BRANCH="master"
 export XBUILD="master-190-860ebf3"
 export XBUILD_NUMBER="190"
