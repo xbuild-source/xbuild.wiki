@@ -29,6 +29,10 @@ mac: missing pip? sudo easy_install pip
 
 # Use
 
+When xbuild is run it determines the build information of the build given by a combination of [url, branch, number, commit] and then outputs the build information in the form of XBUILD_ environment variables.
+
+If a script provided then xbuild (a) archives the build, (b) runs the ```xbuildfile``` file and (c) runs the given script
+
 Usage:
 
 <pre>
