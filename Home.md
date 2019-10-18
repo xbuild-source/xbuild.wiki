@@ -1,6 +1,9 @@
 Welcome to the xbuild wiki!
 
-Xbuild is a cli tool that makes it easy to get a human-friendly monotonically increasing git repo build number.
+Xbuild is a cli tool that helps to achieve ci/cd.
+
+1. makes it easy for humans and machines to get a monotonically increasing build number
+2. makes it easy for humans and machines to build with a build number
 
 The xbuild number is effectively ```git rev-list <branch> --count --first-parent```.
 
