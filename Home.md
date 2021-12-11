@@ -17,7 +17,7 @@ use pip:
 pip install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
 </pre>
 
-didn't work? try pip3:
+didn't work? try using pip3:
 
 <pre>
 pip3 install https://github.com/xbuild-source/xbuild/releases/latest/download/xbuild-jar.zip
@@ -25,7 +25,7 @@ pip3 install https://github.com/xbuild-source/xbuild/releases/latest/download/xb
 
 try not to use sudo
 
-mac: missing pip? sudo easy_install pip
+MacOs: missing pip? sudo easy_install pip
 
 # Use
 
